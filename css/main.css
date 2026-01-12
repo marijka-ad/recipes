@@ -9,10 +9,32 @@ body {
     margin: 150px auto;
 }
 
+hr {
+    margin: 70px 0px 30px;
+    border-color:  rgb(138, 106, 115);
+    border-style: dashed;
+}
+
 h1,
 h3 {
     text-align: center;
     color: rgb(138, 106, 115);
+}
+
+li,
+p {
+    font-family: "Source Sans 3";
+    font-size: 18px;
+    color: rgb(65, 22, 34);
+}
+
+ul,
+ol {
+    margin: 20px 70px 20px 20px;
+}
+
+p {
+    margin: 30px 70px 20px 50px;
 }
 
 h1 {
