@@ -88,3 +88,27 @@ img:hover {
     width: 350px;
     cursor: pointer;
 }
+
+main {
+    margin-bottom: 150px;
+}
+
+footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    background-color: rgb(255, 247, 247);
+}
+
+footer > p {
+    font-family: "Source Sans 3";
+    font-size: 36px;
+    color: rgb(65, 22, 34);
+}
+
+.link {
+    color: rgb(172, 115, 115);
+    text-decoration: none;
+}
