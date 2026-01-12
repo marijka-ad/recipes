@@ -9,21 +9,40 @@ body {
     margin: 150px auto;
 }
 
-h1 {
+h1,
+h3 {
     text-align: center;
     color: rgb(138, 106, 115);
 }
 
+h1 {
+    font-family: "Playfair Display";
+    font-size: 50px;
+    text-shadow: 1px 1px 0px rgb(78, 51, 59);
+}
+
+h3 {
+    font-size: 40px;
+    font-family: "Source Sans 3";
+    font-weight: 350;
+    margin-top: 20px;
+}
+
 .images {
     display: flex;
-    margin: 50px auto;
+    margin: 70px auto;
+}
+
+.soup {
+    display: flex;
+    flex-direction: column;
 }
 
 img {
     width: 300px;
     height: 400px;
     object-fit: cover;
-    margin: 10px 20px;
+    margin: 0px 20px;
     transition: width 0.5s;
     box-shadow: 5px 10px 0px rgb(177, 207, 189), -15px -20px 0px rgb(244, 172, 183);   
 }
