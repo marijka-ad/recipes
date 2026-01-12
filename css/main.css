@@ -1,5 +1,17 @@
 body {
-    background-color: rgb(255, 229, 246);
+    background-color: rgb(250, 238, 240);
+    background-image: radial-gradient(rgb(255, 181, 181) 2px, transparent 0);
+    background-size: 40px 40px;
+}
+
+.wrapper {
+    width: 1000px;
+    margin: 150px auto;
+}
+
+h1 {
+    text-align: center;
+    color: rgb(138, 106, 115);
 }
 
 .images {
@@ -13,7 +25,7 @@ img {
     object-fit: cover;
     margin: 10px 20px;
     transition: width 0.5s;
-    box-shadow: 5px 10px 0px rgb(113, 234, 255), -15px -20px 0px rgb(255, 125, 233);   
+    box-shadow: 5px 10px 0px rgb(177, 207, 189), -15px -20px 0px rgb(244, 172, 183);   
 }
 
 img:hover {
