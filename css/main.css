@@ -9,8 +9,23 @@ body {
     margin: 150px auto;
 }
 
+.home-butt {
+    display: block;
+    margin: auto;
+    width: 700px;
+    text-align: center;
+    text-decoration: none;
+    border: none;
+    background-color: rgb(138, 106, 115);
+    color: rgb(250, 238, 240);
+    font-family: "Source Sans 3";
+    font-size: 24px;
+    padding: 10px;
+    border-radius: 25px;
+}
+
 hr {
-    margin: 70px 0px 30px;
+    margin: 20px 0px 50px;
     border-color:  rgb(138, 106, 115);
     border-style: dashed;
 }
@@ -71,4 +86,5 @@ img {
 
 img:hover {
     width: 350px;
+    cursor: pointer;
 }
