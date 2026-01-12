@@ -1,0 +1,21 @@
+body {
+    background-color: rgb(255, 229, 246);
+}
+
+.images {
+    display: flex;
+    margin: 50px auto;
+}
+
+img {
+    width: 300px;
+    height: 400px;
+    object-fit: cover;
+    margin: 10px 20px;
+    transition: width 0.5s;
+    box-shadow: 5px 10px 0px rgb(113, 234, 255), -15px -20px 0px rgb(255, 125, 233);   
+}
+
+img:hover {
+    width: 350px;
+}
